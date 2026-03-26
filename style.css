@@ -1,0 +1,16 @@
+body {
+    background-color: rgb(0, 0, 73);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    border: 6px white;
+    border-color: rgb(127, 228, 198);
+    border-style:dotted;
+    border-radius: 3cap;
+}
+img {
+    border-radius: 20cap;
+}
+hr {
+    border-style: dotted;
+    border-color: rgb(127, 228, 198);
+}
